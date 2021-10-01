@@ -2,8 +2,9 @@
 
 
 # Application web
-##  Framework de développement
 **Spring**
+
+**Apache Maven** : Pour faciliter la gestion des dépendances de l'application
 
 # Environnement d'intégration
 
