@@ -2,7 +2,11 @@
 
 
 # Application web
-**Spring**
+**Spring** 
+
+Dépendances: 
+* Thymeleaf
+* Connecteur BDD
 
 **Apache Maven** : Pour faciliter la gestion des dépendances de l'application
 
