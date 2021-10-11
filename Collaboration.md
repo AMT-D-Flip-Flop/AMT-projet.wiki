@@ -15,3 +15,6 @@ Avec l'utilisation de webhooks, nous pouvons être alerté lorsque un test unita
 
 ## Telegram
 **Telegram** est utilisé pour discuter en dehors des heures assignés au projet et pour gérer l'organisation.
+
+## iceScrum
+Nous permet d'appliquer le management agile scrum dans la réalisation de notre projet. Toute l'équipe peut collaborer sur les taches et avoir une vue globale de l'avancée du projet et du planning.
