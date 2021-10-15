@@ -28,6 +28,9 @@ Nous utilisons **IntelliJ IDEA Ultimate** comme IDE car il intègre J2EE sans mo
 
 Il intègre aussi la gestion de git ce qui nous permet de crée des feature branch et de commit plus rapidement.
 
+## Docker
+Afin de setup un environnement de développement rapidement et identique pour tout le monde, nous utilisons Docker pour de faire tourner un serveur MySQL ainsi qu'adminer qui nou permet de voir l'état de la base de donnée de manière graphique.
+
 ## Discord
 **Discord** nous permet de collaborer vocalement et de discuter du projet dans des canaux spécifiques. Nous pouvons aussi envoyer des fichiers et garder un historique de la conversation.
 
