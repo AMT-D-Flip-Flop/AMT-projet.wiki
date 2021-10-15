@@ -4,7 +4,7 @@ Chaque collaborateur du projet qui veut contribuer doit créer une issue qui dé
 
 Lorsque le feature est implémenté, le contributeur doit faire une pull request qui référence son issue et y assigné des collaborateur pour une review.
 
-Si les reviewers sont d'accord, ils mergent la feature branch sur "dev".
+Si les reviewers sont d'accord et que les tests passent, ils mergent la feature branch sur "dev". Lorsque le sprint se termine, la branche "dev" et merge dans "main" et le projet est automatiquement déployer sur le serveur si tous les tests passent grâce aux Github Actions
 
 # Pratiques
 Le projets suit les pratiques SCRUM.
