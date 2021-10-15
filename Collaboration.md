@@ -1,4 +1,24 @@
-Cette page décris les outils de collaboration utilisé dans ce projet.
+# Workflow
+Le projet fonctionne sur le principe de "Feature Branch".
+Chaque collaborateur du projet qui veut contribuer doit créer une issue qui décrit ce qu'il va faire (en reprennant les informations de la story) et créer une branche sous la forme "fb-nomDuFeature".
+
+Lorsque le feature est implémenté, le contributeur doit faire une pull request qui référence son issue et y assigné des collaborateur pour une review.
+
+Si les reviewers sont d'accord, ils mergent la feature branch sur "dev".
+
+# Pratiques
+Le projets suit les pratiques SCRUM.
+
+Au début de chaque sprint, l’équipe écrits les stories liées à celui-ci sur iceScrum et commence a travailler dessus ainsi que sur les stories en backlog.
+
+Lorsque une story es tterminée, une
+
+Chaque semaine, l'équipe discute de avancé du projet.
+
+A la fin du sprint, L’équipe regarde ce qui à été terminé et mets les stories non terminées dans le backlog pou le prochain sprint.
+
+# Outils
+Cette partie décris les outils de collaboration utilisé dans ce projet.
 
 ## Github
 **Github** nous permet de travailler à plusieurs sur le projet en distribuant nos taches en fonctions des features à ajouter. Il nous permet aussi de suivre l’évolution du projet grâce à la section Projet qui nous permet de manager nos sprint et de voir rapidement sur quoi chacun travail.
