@@ -2,6 +2,17 @@ Ce document décrit la convention de nommage utilisée dans le projet.
 
 Le code est écrit en anglais pour faciliter la compréhension.
 
+## En-tête des fichiers
+`/**
+ * Date de création : 13.05.2021
+ * Groupe : PRO-A-07
+ * Description :
+ *  Remarques
+ */`
+
+## Documentation
+La documentation se fait selon la norme javadoc
+
 ## Classes et interfaces
 * Doivent être un nom(noun) ou adjectif pour les interfaces, avec la première lettre en majuscule.
 * N’utilisent pas d'acronyme ou d’abréviation.
