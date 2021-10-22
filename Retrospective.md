@@ -5,8 +5,8 @@ Ce qui a bien fonctionné :
 * Entraide et communication
 * Outils de collaboration
 
-Ce qui a moins bien marché: </br>
--Perte de temps pour le passage github issue à icescrum
+Ce qui a moins bien marché: 
+* Perte de temps pour le passage github issue à icescrum
 
 Warnings : 
 Il faut faire attention à bien suivre le backlog
