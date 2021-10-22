@@ -5,7 +5,7 @@ Ce qui a bien fonctionné :
 * Entraide et communication
 * Outils de collaboration
 
-Ce qui a moins bien marché:
+Ce qui a moins bien marché: \n
 -Perte de temps pour le passage github issue à icescrum
 
 Warnings : 
