@@ -9,4 +9,6 @@ Ce qui a moins bien marché:
 * Perte de temps pour le passage github issue à icescrum
 
 Warnings : 
-Il faut faire attention à bien suivre le backlog
+* Il faut faire attention à bien suivre le backlog
+* Mieux justifier le choix technologique
+
