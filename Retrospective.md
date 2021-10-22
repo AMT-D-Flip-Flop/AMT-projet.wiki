@@ -1,9 +1,9 @@
 # Rétrospective
 
 Ce qui a bien fonctionné : 
--Répartition des tâches
--Entraide et communication
--Outils de collaboration
+* Répartition des tâches
+* Entraide et communication
+* Outils de collaboration
 
 Ce qui a moins bien marché:
 -Perte de temps pour le passage github issue à icescrum
