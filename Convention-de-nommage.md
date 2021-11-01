@@ -6,9 +6,9 @@ Le code est écrit en anglais pour faciliter la compréhension.
 ### En-tête des fichiers
 /**
  * Date de création : 13.05.2021
- * Groupe : PRO-A-07
+ * Groupe : AMT-D-Flip-Flop
  * Description :
- *  Remarques
+ * Remarques :
  */
 
 ### En-tête des fonctions
