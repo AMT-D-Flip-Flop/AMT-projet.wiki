@@ -1,6 +1,6 @@
 # Application web
-## Java 8
-Java 8 était un requirement pour ce projet
+## Amazon Corretto 8
+Java 8 était un requirement pour ce projet, afin de pouvoir intégrer le bucket AWS pour le CDN privé nous avons donc utilisé le SDK Amazon Corretto 8.
 
 ## Spring Boot 2.5.5
 Le framework Spring Boot nous permet de rapidement crée une application web MVC et d'y ajouter des plugins comme Spring Security ou encore Thymeleaf.
