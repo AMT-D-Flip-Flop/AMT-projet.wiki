@@ -8,7 +8,7 @@ Se trouve à l'enplacement:
 
 _AMT-projet/Documentation/bdd-uml.png_
 
-## Diagrammes de class 
+## Diagrammes de classe 
 
 Sont disponibles aux chemins:
 
