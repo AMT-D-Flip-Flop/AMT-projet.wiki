@@ -2,9 +2,14 @@
 
 La documentation du micro-service est sur le wiki de celle-ci
 
+## Diagramme de séquence
+
+Se trouve à l'emplacement : _AMT-projet/Documentation/diag-sequence.png
+Par manque de temps, celui-ci est une version très simplifiée d'un échange réussie entre un utilisateur et l'application pour se créer un compte et se connecter
+
 ## Schéma UML base de donnée
 
-Se trouve à l'enplacement:
+Se trouve à l'emplacement:
 
 _AMT-projet/Documentation/bdd-uml.png_
 
