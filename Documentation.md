@@ -10,7 +10,7 @@ _AMT-projet/Documentation/bdd-uml.png_
 
 Sont disponibles aux chemins:
 
-´´´_AMT-projet/Documentation/DiagrammesDeClass_
+'''_AMT-projet/Documentation/DiagrammesDeClass_
 _├── Controller_
 _│   └── UML_Controller_wpk.png_
 _├── Entities_
@@ -23,4 +23,4 @@ _├── Security_
 _│   └── UML_Security_wpk.png_
 _├── Service_
 _│   └── UML_Service_wpk.png_
-_└── UML_App_wpk.png_´´´
+_└── UML_App_wpk.png_'''
