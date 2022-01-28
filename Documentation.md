@@ -1,10 +1,14 @@
 # Projet principal
 
-Un schéma UML de la base de donnée est présente à l'enplacement:
+## Schéma UML base de donnée
+
+Se trouve à l'enplacement:
 
 _AMT-projet/Documentation/bdd-uml.png_
 
-Les diagrammes de class sont disponibles à ces chemins:
+## Siagrammes de class 
+
+Sont disponibles aux chemins:
 
 _AMT-projet/Documentation/DiagrammesDeClass_
 _├── Controller_
